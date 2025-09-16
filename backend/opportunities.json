@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Google Software Engineering Internship",
+    "company": "Google",
+    "location": "Remote",
+    "duration": "12 weeks",
+    "course": "Computer Science",
+    "deadline": "2025-09-30T00:00:00.000Z",
+    "description": "Work on real-world projects with Google engineers, gaining experience in large-scale systems and cutting-edge technologies.",
+    "url": "https://careers.google.com/internships"
+  },
+  {
+    "title": "UNICEF Fellowship on Data Science",
+    "company": "UNICEF",
+    "location": "New York, USA",
+    "duration": "6 months",
+    "course": "Data Science, Statistics, Social Sciences",
+    "deadline": "2025-10-15T00:00:00.000Z",
+    "description": "Support UNICEF projects with data-driven insights to improve children's welfare worldwide.",
+    "url": "https://www.unicef.org/fellowships"
+  },
+  {
+    "title": "Microsoft AI Residency Program",
+    "company": "Microsoft",
+    "location": "Redmond, WA",
+    "duration": "1 year",
+    "course": "Artificial Intelligence, Machine Learning",
+    "deadline": "2025-09-25T00:00:00.000Z",
+    "description": "Collaborate with leading AI researchers at Microsoft to tackle open challenges in AI.",
+    "url": "https://careers.microsoft.com/ai-residency"
+  },
+  {
+    "title": "African Union Youth Fellowship",
+    "company": "African Union",
+    "location": "Addis Ababa, Ethiopia",
+    "duration": "1 year",
+    "course": "Public Policy, International Relations",
+    "deadline": "2025-10-01T00:00:00.000Z",
+    "description": "Contribute to African Union programs and strengthen youth participation in policymaking.",
+    "url": "https://au.int/youth-fellowship"
+  },
+  {
+    "title": "Facebook/Meta Product Design Internship",
+    "company": "Meta",
+    "location": "Menlo Park, CA",
+    "duration": "10 weeks",
+    "course": "Design, Human-Computer Interaction",
+    "deadline": "2025-09-20T00:00:00.000Z",
+    "description": "Shape the future of Meta products by contributing to design and UX research.",
+    "url": "https://www.metacareers.com/internships"
+  },
+  {
+    "title": "World Bank Summer Internship",
+    "company": "World Bank",
+    "location": "Washington, D.C.",
+    "duration": "12 weeks",
+    "course": "Economics, Finance, Development Studies",
+    "deadline": "2025-11-01T00:00:00.000Z",
+    "description": "Join the World Bank’s teams working on global development and financial inclusion.",
+    "url": "https://www.worldbank.org/careers/internship"
+  },
+  {
+    "title": "Tesla Engineering Internship",
+    "company": "Tesla",
+    "location": "Fremont, CA",
+    "duration": "4 months",
+    "course": "Engineering, Mechanical, Electrical",
+    "deadline": "2025-09-28T00:00:00.000Z",
+    "description": "Help design, test, and build revolutionary products at Tesla.",
+    "url": "https://www.tesla.com/careers/internships"
+  },
+  {
+    "title": "MIT Media Lab Research Assistantship",
+    "company": "MIT Media Lab",
+    "location": "Cambridge, MA",
+    "duration": "2 years",
+    "course": "Media Arts, Technology, Innovation",
+    "deadline": "2025-12-01T00:00:00.000Z",
+    "description": "Work on groundbreaking interdisciplinary projects at the MIT Media Lab.",
+    "url": "https://www.media.mit.edu/opportunities"
+  },
+  {
+    "title": "Kofi Annan Fellowship in Global Health Leadership",
+    "company": "Kofi Annan Foundation",
+    "location": "Geneva, Switzerland",
+    "duration": "1 year",
+    "course": "Public Health, Leadership",
+    "deadline": "2025-10-10T00:00:00.000Z",
+    "description": "Develop leadership skills to drive health equity in Africa and beyond.",
+    "url": "https://kofiannanfoundation.org/fellowship"
+  },
+  {
+    "title": "Andela Software Engineering Fellowship",
+    "company": "Andela",
+    "location": "Remote (Africa)",
+    "duration": "6 months",
+    "course": "Software Engineering, Web Development",
+    "deadline": "2025-09-22T00:00:00.000Z",
+    "description": "A fellowship that trains and places African software developers into global teams.",
+    "url": "https://andela.com/fellowship"
+  }
+]
